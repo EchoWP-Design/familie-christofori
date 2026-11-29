@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "title": "EchoSim",
+    "sub": "Simulationsmonitor",
+    "url": "https://github.com/EchoWP-Design/echowp-sim-releases/releases"
+  },
+  {
+    "title": "EchoVent",
+    "sub": "Simulationsrespirator",
+    "url": "https://github.com/EchoWP-Design/echowp-vent-releases/releases"
+  },
+  {
+    "title": "EchoFall",
+    "sub": "Fall-Simulation",
+    "url": "https://github.com/EchoWP-Design/echowp-fall-releases/releases"
+  }
+]

@@ -1,17 +1,22 @@
 [
   {
-    "title": "EchoSim",
+    "title": "EchoSim - aktueller Release",
     "sub": "Simulationsmonitor",
     "url": "https://github.com/EchoWP-Design/echowp-sim-releases/releases"
   },
   {
-    "title": "EchoVent",
+    "title": "EchoVent - aktueller Release",
     "sub": "Simulationsrespirator",
     "url": "https://github.com/EchoWP-Design/echowp-vent-releases/releases"
   },
   {
-    "title": "EchoFall",
+    "title": "EchoFall - aktueller Release",
     "sub": "Fall-Simulation",
     "url": "https://github.com/EchoWP-Design/echowp-fall-releases/releases"
+  },
+  {
+    "title": "EchoVital - aktueller Release",
+    "sub": "Spielerisches erlernen (notfall-)medizinischer Fähigkeiten",
+    "url": "https://github.com/EchoWP-Design/echowp-vital/releases"
   }
 ]

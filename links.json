@@ -18,5 +18,10 @@
     "title": "EchoVital - aktueller Release",
     "sub": "Spielerisches erlernen (notfall-)medizinischer Fähigkeiten",
     "url": "https://github.com/EchoWP-Design/echowp-vital/releases"
+  },
+  {
+    "title": "EchoPhysio - aktueller Release",
+    "sub": "Spielerisches erlernen von Behandlungskonzepten",
+    "url": "https://github.com/EchoWP-Design/echowp-physio/releases"
   }
 ]
